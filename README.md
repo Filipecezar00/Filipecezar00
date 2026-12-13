@@ -1,16 +1,16 @@
 # Filipe Cezar
 
-### Full Stack Software Developer | Applied AI | AI-First Systems
+**Full Stack Software Developer | Applied AI | AI-First Systems**
 
 Desenvolvedor de Software Full Stack, com foco em Engenharia de Software e Inteligência Artificial Aplicada. Desenvolvo sistemas de ponta a ponta, priorizando arquiteturas robustas, escalabilidade e soluções orientadas a problemas reais.
 
-##  Sobre mim
+## Sobre mim
 
-Há aproximadamente dois anos, desenvolvo soluções na **Nexgine Labs**, iniciativa independente voltada à Engenharia de Software e à exploração de Inteligência Artificial aplicada.
+Há aproximadamente dois anos, desenvolvo soluções na Nexgine Labs, iniciativa independente voltada à Engenharia de Software e à exploração de Inteligência Artificial aplicada.
 
 Minha atuação envolve arquitetura, desenvolvimento Full Stack, integração de serviços, automação e implantação de aplicações em produção.
 
-##  Experiência e contribuições técnicas
+## Experiência e contribuições técnicas
 
 - **Arquitetura e organização de sistemas:** desenvolvimento de back-ends modulares e aplicações em camadas, promovendo separação de responsabilidades, menor acoplamento e facilidade de manutenção e evolução.
 
@@ -26,44 +26,22 @@ Minha atuação envolve arquitetura, desenvolvimento Full Stack, integração de
 
 - **Qualidade e entrega contínua:** implementação de testes automatizados e pipelines CI/CD com GitHub Actions, fortalecendo a validação de alterações e a confiabilidade dos deploys.
 
-##  Stack & Technologies
+## Stack & Technologies
 
-### Frontend
+**Frontend:** React, React Native, Expo, JavaScript, TypeScript.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,ts,js,html,css](https://skillicons.dev/icons?i=react,ts,js,html,css)" />
-\</p>
+**Backend:** Node.js, Express, REST APIs, Socket.IO.
 
-### Backend
+**Databases:** MySQL, TiDB, MongoDB.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
-\</p>
+**AI:** LLM Integration, Prompt Engineering, AI Applications.
 
-### Databases
+**Tools & Infrastructure:** Git, GitHub Actions, Jest, Docker, Render, Vercel.
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" /> \</p>
+## Contato
 
-### Tools & Infrastructure
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,docker,githubactions,jest,vercel](https://skillicons.dev/icons?i=git,github,docker,githubactions,jest,vercel)" /> \</p>
-
-### Applied AI
-
-- LLM Integration
-- Prompt Engineering
-- AI Applications
-- Conversational AI
-
-##  Contato
-
-\
-
+[LinkedIn](https://www.linkedin.com/in/filipe-cezar-746954349/) · [GitHub](https://github.com/Filipecezar00)
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Engineering Intelligence. Building the Future.\</strong>
-&#x20; \<br />
-&#x20; Nexgine Labs
-\</p>
+**Engineering Intelligence. Building the Future.**
