@@ -6,7 +6,7 @@ Desenvolvedor de Software Full Stack, com foco em Engenharia de Software e Intel
 
 ## Sobre mim
 
-Há aproximadamente dois anos, desenvolvo soluções na Nexgine Labs, iniciativa independente voltada à Engenharia de Software e à exploração de Inteligência Artificial aplicada.
+Há aproximadamente três anos, desenvolvo soluções na Nexgine Labs, iniciativa independente voltada à Engenharia de Software e à exploração de Inteligência Artificial aplicada.
 
 Minha atuação envolve arquitetura, desenvolvimento Full Stack, integração de serviços, automação e implantação de aplicações em produção.
 
