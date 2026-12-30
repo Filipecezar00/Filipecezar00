@@ -1,6 +1,6 @@
 # Filipe Cezar
 
-**AI Enginner | RAG, Embeddings & Vector Search | Full Stack Developer**
+**AI Engineer | RAG, Embeddings & Vector Search | Full Stack Developer**
 
 AI Enginner, com foco em Engenharia de Software e Inteligência Artificial Aplicada. Desenvolvo sistemas de ponta a ponta, priorizando arquiteturas robustas, escalabilidade e soluções orientadas a problemas reais.
 
