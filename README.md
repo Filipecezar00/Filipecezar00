@@ -13,17 +13,17 @@ Minha atuação envolve arquitetura, desenvolvimento Full Stack, integração de
 ## Experiência e contribuições técnicas
 
 - **Arquitetura e organização de sistemas:** desenvolvimento de back-ends modulares e aplicações em camadas, promovendo separação de responsabilidades, menor acoplamento e facilidade de manutenção e evolução.
-- 
+ 
 - **Sistemas em tempo real:** implementação de comunicação bidirecional, autenticação, gerenciamento de conexões e eventos com Socket.IO, proporcionando experiências interativas e sincronização de informações.
-- 
+  
 - **Performance e gerenciamento de dados:** implementação de estratégias de cache, sincronização e invalidação de dados, reduzindo requisições redundantes e melhorando a responsividade das aplicações.
-- 
+  
 - **Inteligência Artificial aplicada:** integração de LLMs, RAG, embeddings e busca vetorial, engenharia de prompts, gerenciamento de contexto conversacional e desenvolvimento de assistentes especializados, com proteção de credenciais e validação de requisições.
-- 
+  
 - **Automação de processos:** implementação de tarefas agendadas, notificações automatizadas e mecanismos de idempotência, reduzindo processamento duplicado e dependência de infraestrutura adicional.
-- 
+  
 - **Confiabilidade em produção:** resolução de inconsistências entre ambientes, sincronização de fusos horários, tratamento de falhas e timeouts e configuração orientada a variáveis de ambiente.
-- 
+  
 - **Qualidade e entrega contínua:** implementação de testes automatizados e pipelines CI/CD com GitHub Actions, fortalecendo a validação de alterações e a confiabilidade dos deploys.
 
 ## Stack & Technologies
